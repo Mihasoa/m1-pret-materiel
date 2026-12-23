@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Numéro ETU** | |
-| **Nom et prénom** | |
-| **Date** | |
+| **Numéro ETU** | 002575|
+| **Nom et prénom** | RANDRIAMIARANA Haingotiana Mihasoa Briane|
+| **Date** | 23/12/2026|
 | **Durée réelle** | |
-| **Dépôt public** | |
-| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
+| **Dépôt public** | https://github.com/Mihasoa/m1-pret-materiel.git|
+| **Chemin de ce journal** | journal/seance-01/journal-seance-01.md |
 | **Dernier commit** | |
 
 ---
@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☒ | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☒ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☒ | ☐ | ☐ |
+| Tests responsive | ☐ | ☒ | ☐ | ☐ |
 
 ---
 
@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+| 23:40| 1 | Squelette liste.html complété (8 trous), 4 équipements saisis, validateur chatgpt| 7e trou <main></main> au lieu de <div></div> et aussi pour envoyé le id vers la page de details| IA|
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,15 +43,19 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : 
+-adapte l'affichage par rapport au taille d'écran utiliser
+-sépare l'entête du contenu 
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : id c'est surtout pour le repère de css pour se repérer dans la page HTML mais name c'est pour appeler la valeur 
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse :La classe navbar-expand-lg signifie que :
+- à partir de 992 px, la navigation s'affiche en version dépliée ;
+- en dessous de 992 px, elle se replie.
 
 ---
 
@@ -61,13 +65,14 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Partie / niveau** :partie 1 , niveau 1 
+- **Essai seul avant le prompt** (durée, résultat) : 15min,nav il manquait : class="navbar navbar-expand-lg" , j'ai pas mis de id dans le href des equipements, j'ai mis div au lieu de main entre le header et le footer 
+- **Prompt envoyé** : voici mon tp je ne devrais pas utiliser l'ia pour les reponses donnes moi juste les documents où je puisse apprendre sur le html comme ça j'apprends en meme temps sans te demander les reponses
+- **Réponse retenue** (résumé) : le main sert à mettre délimiter le contenu principal,navbar-expand sert à délimiter le seuil
+- **Réponse rejetée ou modifiée**, avec la raison :aucune
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :https://www.w3schools.com/html/html5_semantic_elements.asp,https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards
+test dans navigateur chrome + inspecter et utilisation du mode responsive , 
+- **Apprentissage** (une phrase, avec vos mots) :navbar est trés utile pour une page responsive 
 
 ### Échange n° 2
 
