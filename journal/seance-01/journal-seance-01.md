@@ -111,7 +111,7 @@ Aucun echange 10min
 ### Échange n° 5
 
 - **Partie / niveau** :Partie5 niveau2 
-- **Essai seul avant le prompt** : ça a bien marché mais sans bootrap du coup absence de style
+- **Essai seul avant le prompt** : 20 min ça a bien marché mais sans bootrap du coup absence de style
 - **Prompt envoyé** : appliques du bootstrap donnes moi où devrais je les mettre 
 - **Réponse retenue** : il m'a donné lignes par lignes avec les explications
 - **Réponse rejetée ou modifiée** : null
