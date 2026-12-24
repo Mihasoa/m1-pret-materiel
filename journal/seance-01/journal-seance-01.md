@@ -36,7 +36,7 @@ Une ligne par étape, remplie pendant le travail.
 | 11:04| 2 |Squelette formulaire.html complété | | |
 |14:00 | 3 | Bootsrap de liste.html| j'ai rien su sur le bootstrap| j'ai tout demandé à chat|
 | 16:10| 4 | faire des captures d'ecrans| | |
-| | 5 | | | |
+| 19:30| 5 | page detail.html| bootstrap toujours en galere| demandé à IA|
 | | 6 | | | |
 
 ### Questions posées par le TP
@@ -97,6 +97,26 @@ Aucun échange
 - **Vérification effectuée** : inspecter du navigateur
 - **Apprentissage** : 
 
+### Échange n° 4
+Aucun echange 10min
+- **Partie / niveau** :Partie3 niveau2 
+- **Essai seul avant le prompt** : j'ai meme pas essayé sans un prompt
+- **Prompt envoyé** : comment je fais ceci (en sitant les etapes du cahier de charge)  je ne connais rien à bootstrap
+- **Réponse retenue** : il m'a donné lignes par lignes avec les explications
+- **Réponse rejetée ou modifiée** : null
+- **Vérification effectuée** : inspecter du navigateur
+- **Apprentissage** : 
+
+
+### Échange n° 5
+
+- **Partie / niveau** :Partie5 niveau2 
+- **Essai seul avant le prompt** : ça a bien marché mais sans bootrap du coup absence de style
+- **Prompt envoyé** : appliques du bootstrap donnes moi où devrais je les mettre 
+- **Réponse retenue** : il m'a donné lignes par lignes avec les explications
+- **Réponse rejetée ou modifiée** : null
+- **Vérification effectuée** : 
+- **Apprentissage** : 
 ---
 
 ## 4. Erreurs et corrections
