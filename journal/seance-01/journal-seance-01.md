@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 | 23:40| 1 | Squelette liste.html complété (8 trous), 4 équipements saisis, validateur chatgpt| 7e trou <main></main> au lieu de <div></div> et aussi pour envoyé le id vers la page de details| IA|
-| | 2 | | | |
+| 11:04| 2 |Squelette formulaire.html complété | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -75,7 +75,7 @@ test dans navigateur chrome + inspecter et utilisation du mode responsive ,
 - **Apprentissage** (une phrase, avec vos mots) :navbar est trés utile pour une page responsive 
 
 ### Échange n° 2
-
+Aucun échange
 - **Partie / niveau** :
 - **Essai seul avant le prompt** :
 - **Prompt envoyé** :
