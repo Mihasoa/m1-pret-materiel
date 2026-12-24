@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 | 23:40| 1 | Squelette liste.html complété (8 trous), 4 équipements saisis, validateur chatgpt| 7e trou <main></main> au lieu de <div></div> et aussi pour envoyé le id vers la page de details| IA|
 | 11:04| 2 |Squelette formulaire.html complété | | |
-| | 3 | | | |
+|14:00 | 3 | Bootsrap de liste.html| j'ai rien su sur le bootstrap| j'ai tout demandé à chat|
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -86,6 +86,16 @@ Aucun échange
 - **Apprentissage** :
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
+
+### Échange n° 3
+
+- **Partie / niveau** :Partie3 niveau2 
+- **Essai seul avant le prompt** : j'ai meme pas essayé sans un prompt
+- **Prompt envoyé** : comment je fais ceci (en sitant les etapes du cahier de charge)  je ne connais rien à bootstrap
+- **Réponse retenue** : il m'a donné lignes par lignes avec les explications
+- **Réponse rejetée ou modifiée** : null
+- **Vérification effectuée** : inspecter du navigateur
+- **Apprentissage** : 
 
 ---
 
