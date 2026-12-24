@@ -76,6 +76,7 @@ test dans navigateur chrome + inspecter et utilisation du mode responsive ,
 
 ### Échange n° 2
 Aucun échange
+14min
 - **Partie / niveau** :
 - **Essai seul avant le prompt** :
 - **Prompt envoyé** :
